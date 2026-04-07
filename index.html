@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Atlas Hotel Arusha - Comfort, Luxury & Affordable Stay in Arusha, Tanzania">
+    <meta name="keywords" content="hotel arusha, accommodation, booking, atlas hotel">
+    <meta name="author" content="Atlas Hotel Arusha">
+    <title>Atlas Hotel Arusha - Luxury & Affordable Accommodation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Sticky Navigation Bar -->
+    <nav id="navbar" class="sticky top-0 z-50 bg-white shadow-md transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-hotel text-blue-600 text-2xl"></i>
+                    <span class="font-bold text-xl text-gray-800">Atlas Hotel Arusha</span>
+                </div>
+                <ul class="hidden md:flex space-x-8">
+                    <li><a href="#home" class="text-gray-700 hover:text-blue-600 transition">Home</a></li>
+                    <li><a href="#rooms" class="text-gray-700 hover:text-blue-600 transition">Rooms</a></li>
+                    <li><a href="#about" class="text-gray-700 hover:text-blue-600 transition">About</a></li>
+                    <li><a href="#gallery" class="text-gray-700 hover:text-blue-600 transition">Gallery</a></li>
+                    <li><a href="#testimonials" class="text-gray-700 hover:text-blue-600 transition">Reviews</a></li>
+                    <li><a href="#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a></li>
+                </ul>
+                <a href="#booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition font-semibold">
+                    Book Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section bg-gradient-to-r from-blue-600 to-blue-800 text-white py-24 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&h=600&fit=crop'); opacity: 0.3;"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center animate-fade-in">
+                <h1 class="text-5xl md:text-6xl font-bold mb-4 leading-tight">
+                    Welcome to Atlas Hotel Arusha
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-blue-100">
+                    Comfort, Luxury & Affordable Stay in Arusha, Tanzania
+                </p>
+                <div class="flex flex-col md:flex-row justify-center gap-4">
+                    <a href="#booking" class="bg-white text-blue-600 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition transform hover:scale-105">
+                        <i class="fas fa-calendar-check mr-2"></i>Book Now
+                    </a>
+                    <a href="#rooms" class="bg-blue-500 text-white px-8 py-3 rounded-lg font-bold hover:bg-blue-400 transition transform hover:scale-105">
+                        <i class="fas fa-door-open mr-2"></i>View Rooms
+                    </a>
+                    <a href="#contact" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-blue-600 transition">
+                        <i class="fas fa-phone mr-2"></i>Contact Us
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Quick Stats -->
+            <div class="grid grid-cols-3 gap-4 mt-12 text-center">
+                <div class="bg-white bg-opacity-20 backdrop-blur p-4 rounded-lg">
+                    <div class="text-3xl font-bold">5.0 ⭐</div>
+                    <div class="text-sm text-blue-100">Guest Rating</div>
+                </div>
+                <div class="bg-white bg-opacity-20 backdrop-blur p-4 rounded-lg">
+                    <div class="text-3xl font-bold">24/7</div>
+                    <div class="text-sm text-blue-100">Customer Support</div>
+                </div>
+                <div class="bg-white bg-opacity-20 backdrop-blur p-4 rounded-lg">
+                    <div class="text-3xl font-bold">1000+</div>
+                    <div class="text-sm text-blue-100">Happy Guests</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Highlights -->
+    <section class="bg-white py-12 border-b-2 border-blue-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="flex flex-col items-center">
+                    <i class="fas fa-wifi text-blue-600 text-3xl mb-2"></i>
+                    <p class="font-semibold text-gray-800">Free Wi-Fi</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <i class="fas fa-utensils text-blue-600 text-3xl mb-2"></i>
+                    <p class="font-semibold text-gray-800">Daily Breakfast</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <i class="fas fa-square-parking text-blue-600 text-3xl mb-2"></i>
+                    <p class="font-semibold text-gray-800">Free Parking</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <i class="fas fa-shuttle-van text-blue-600 text-3xl mb-2"></i>
+                    <p class="font-semibold text-gray-800">Airport Shuttle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Room Types</h2>
+                <p class="text-lg text-gray-600">Choose the perfect room for your stay</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Single Room -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition transform hover:scale-105">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=300&fit=crop" alt="Single Room" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                        <div class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-bold">Single</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Single Room</h3>
+                        <p class="text-gray-600 mb-4">Perfect for solo travelers seeking comfort and convenience.</p>
+                        <div class="flex items-baseline gap-2 mb-4">
+                            <span class="text-3xl font-bold text-blue-600">From TSh 66,752</span>
+                            <span class="text-gray-500 text-sm">/per night</span>
+                        </div>
+                        <ul class="text-gray-700 mb-6 space-y-2 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Air Conditioning</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Private Bathroom</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>30m² Room</li>
+                        </ul>
+                        <a href="#booking" class="w-full bg-blue-600 text-white py-2 rounded-lg font-bold hover:bg-blue-700 transition">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Double Room -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition transform hover:scale-105 border-2 border-blue-600">
+                    <div class="h-48 bg-gradient-to-br from-blue-500 to-blue-700 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=300&fit=crop" alt="Double Room" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                        <div class="absolute top-4 right-4 bg-red-600 text-white px-3 py-1 rounded-full text-sm font-bold">POPULAR</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Double Room</h3>
+                        <p class="text-gray-600 mb-4">Ideal for couples seeking a romantic and comfortable getaway.</p>
+                        <div class="flex items-baseline gap-2 mb-4">
+                            <span class="text-3xl font-bold text-blue-600">From TSh 67,860</span>
+                            <span class="text-gray-500 text-sm">/per night</span>
+                        </div>
+                        <ul class="text-gray-700 mb-6 space-y-2 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Air Conditioning</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Private Bathroom</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>45m² Room</li>
+                        </ul>
+                        <a href="#booking" class="w-full bg-blue-600 text-white py-2 rounded-lg font-bold hover:bg-blue-700 transition">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Twin Room -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition transform hover:scale-105">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=300&fit=crop" alt="Twin Room" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                        <div class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-bold">Twin</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Twin Room</h3>
+                        <p class="text-gray-600 mb-4">Great for friends or business travelers needing separate beds.</p>
+                        <div class="flex items-baseline gap-2 mb-4">
+                            <span class="text-3xl font-bold text-blue-600">From TSh 113,750</span>
+                            <span class="text-gray-500 text-sm">/per night</span>
+                        </div>
+                        <ul class="text-gray-700 mb-6 space-y-2 text-sm">
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Air Conditioning</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>Private Bathroom</li>
+                            <li><i class="fas fa-check text-green-500 mr-2"></i>50m² Room</li>
+                        </ul>
+                        <a href="#booking" class="w-full bg-blue-600 text-white py-2 rounded-lg font-bold hover:bg-blue-700 transition">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&h=400&fit=crop" alt="Hotel Exterior" class="rounded-lg shadow-lg">
+                </div>
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-800 mb-4">About Atlas Hotel Arusha</h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Located at the heart of Arusha, Tanzania, Atlas Hotel Arusha is your perfect destination for comfort, 
+                        luxury, and affordability. We pride ourselves on offering exceptional service to all our guests.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Our hotel features spotlessly clean rooms, friendly staff, and competitive prices. Whether you're 
+                        visiting for business or leisure, we ensure your stay is unforgettable.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-green-500 text-xl"></i>
+                            <span class="text-gray-700">Clean, modern, and comfortable rooms</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-green-500 text-xl"></i>
+                            <span class="text-gray-700">Affordable pricing with premium service</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-green-500 text-xl"></i>
+                            <span class="text-gray-700">Friendly and professional staff</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-green-500 text-xl"></i>
+                            <span class="text-gray-700">24/7 customer support</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Hotel Gallery</h2>
+                <p class="text-lg text-gray-600">Experience the beauty of Atlas Hotel Arusha</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer h-64">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500&h=400&fit=crop" alt="Gallery 1" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition"></div>
+                </div>
+                <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer h-64">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&h=400&fit=crop" alt="Gallery 2" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition"></div>
+                </div>
+                <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer h-64">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500&h=400&fit=crop" alt="Gallery 3" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition"></div>
+                </div>
+                <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer h-64">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&h=400&fit=crop" alt="Gallery 4" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition"></div>
+                </div>
+                <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer h-64">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500&h=400&fit=crop" alt="Gallery 5" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition"></div>
+                </div>
+                <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer h-64">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500&h=400&fit=crop" alt="Gallery 6" class="w-full h-full object-cover group-hover:scale-110 transition duration-300">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Guest Reviews</h2>
+                <p class="text-lg text-gray-600">What our guests have to say</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 rounded-lg shadow-md p-6 hover:shadow-lg transition">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "Amazing stay! The rooms were clean, the staff was very friendly, and the breakfast was excellent. 
+                        I'll definitely come back to Atlas Hotel Arusha."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://i.pravatar.cc/150?img=1" alt="Guest" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <p class="font-bold text-gray-800">Sarah Johnson</p>
+                            <p class="text-sm text-gray-600">Tourist</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 rounded-lg shadow-md p-6 hover:shadow-lg transition">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "Excellent value for money. The hotel is well-maintained, and the location is perfect for exploring 
+                        Arusha. Highly recommended for all travelers!"
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://i.pravatar.cc/150?img=2" alt="Guest" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <p class="font-bold text-gray-800">John Smith</p>
+                            <p class="text-sm text-gray-600">Business Traveler</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 rounded-lg shadow-md p-6 hover:shadow-lg transition">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4 italic">
+                        "The best affordable hotel in Arusha! Great atmosphere, comfortable beds, and delicious breakfast. 
+                        Looking forward to my next stay!"
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://i.pravatar.cc/150?img=3" alt="Guest" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <p class="font-bold text-gray-800">Emily Davis</p>
+                            <p class="text-sm text-gray-600">Adventurer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking System -->
+    <section id="booking" class="py-16 bg-gradient-to-r from-blue-50 to-gray-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Book Your Stay</h2>
+                <p class="text-lg text-gray-600">Fill in your details to make a reservation</p>
+            </div>
+
+            <div class="bg-gray-900 rounded-lg shadow-xl p-8">
+                <form id="bookingForm" method="POST" action="/atlashotelarusha/php/bookings.php" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <!-- Name -->
+                        <div>
+                            <label class="block text-white font-semibold mb-2">Full Name *</label>
+                            <input type="text" name="name" required class="w-full px-4 py-3 border border-gray-600 rounded-lg focus:outline-none focus:border-blue-400 transition bg-gray-800 text-white placeholder-gray-400" placeholder="Your full name">
+                        </div>
+
+                        <!-- Email -->
+                        <div>
+                            <label class="block text-white font-semibold mb-2">Email Address *</label>
+                            <input type="email" name="email" required class="w-full px-4 py-3 border border-gray-600 rounded-lg focus:outline-none focus:border-blue-400 transition bg-gray-800 text-white placeholder-gray-400" placeholder="your@email.com">
+                        </div>
+
+                        <!-- Phone -->
+                        <div>
+                            <label class="block text-white font-semibold mb-2">Phone Number *</label>
+                            <input type="tel" name="phone" required class="w-full px-4 py-3 border border-gray-600 rounded-lg focus:outline-none focus:border-blue-400 transition bg-gray-800 text-white placeholder-gray-400" placeholder="+255 755 033 530">
+                        </div>
+
+                        <!-- Room Type -->
+                        <div>
+                            <label class="block text-white font-semibold mb-2">Room Type *</label>
+                            <select name="room_type" required class="w-full px-4 py-3 border border-gray-600 rounded-lg focus:outline-none focus:border-blue-400 transition bg-gray-800 text-white">
+                                <option value="" class="bg-gray-800 text-white">Select Room Type</option>
+                                <option value="Single Room" class="bg-gray-800 text-white">Single Room (TSh 66,752)</option>
+                                <option value="Double Room" class="bg-gray-800 text-white">Double Room (TSh 67,860)</option>
+                                <option value="Twin Room" class="bg-gray-800 text-white">Twin Room (TSh 113,750)</option>
+                            </select>
+                        </div>
+
+                        <!-- Check-in Date -->
+                        <div>
+                            <label class="block text-white font-semibold mb-2">Check-in Date *</label>
+                            <input type="date" name="checkin_date" required class="w-full px-4 py-3 border border-gray-600 rounded-lg focus:outline-none focus:border-blue-400 transition bg-gray-800 text-white">
+                        </div>
+
+                        <!-- Check-out Date -->
+                        <div>
+                            <label class="block text-white font-semibold mb-2">Check-out Date *</label>
+                            <input type="date" name="checkout_date" required class="w-full px-4 py-3 border border-gray-600 rounded-lg focus:outline-none focus:border-blue-400 transition bg-gray-800 text-white">
+                        </div>
+
+                        <!-- Number of Guests -->
+                        <div class="md:col-span-2">
+                            <label class="block text-white font-semibold mb-2">Number of Guests *</label>
+                            <input type="number" name="guests" min="1" max="4" required class="w-full px-4 py-3 border border-gray-600 rounded-lg focus:outline-none focus:border-blue-400 transition bg-gray-800 text-white placeholder-gray-400" placeholder="1">
+                        </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="w-full bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 rounded-lg font-bold text-lg hover:from-blue-700 hover:to-blue-800 transition transform hover:scale-105">
+                        <i class="fas fa-lock mr-2"></i>Confirm Booking
+                    </button>
+
+                    <!-- WhatsApp Option -->
+                    <div class="text-center pt-6 border-t border-gray-600">
+                        <p class="text-gray-300 mb-3">Or book via WhatsApp for faster service</p>
+                        <a href="https://wa.me/255755033530?text=Hello%2C%20I%20want%20to%20book%20a%20room%20at%20Atlas%20Hotel%20Arusha.%20Please%20assist%20me." target="_blank" class="inline-block bg-green-500 text-white px-6 py-3 rounded-lg font-bold hover:bg-green-600 transition">
+                            <i class="fab fa-whatsapp mr-2"></i>Chat on WhatsApp
+                        </a>
+                    </div>
+                </form>
+
+                <!-- Success Message -->
+                <div id="successMessage" class="hidden mt-6 p-4 bg-green-100 border border-green-400 text-green-700 rounded-lg">
+                    <i class="fas fa-check-circle mr-2"></i>
+                    <span id="successText"></span>
+                </div>
+
+                <!-- Error Message -->
+                <div id="errorMessage" class="hidden mt-6 p-4 bg-red-100 border border-red-400 text-red-700 rounded-lg">
+                    <i class="fas fa-exclamation-circle mr-2"></i>
+                    <span id="errorText"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Get in Touch</h2>
+                <p class="text-lg text-gray-600">We're here to help with any questions</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-blue-600 text-white">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Location</h3>
+                            <p class="text-gray-600">Kikuyu & Somali Rd, Arusha, Tanzania</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-blue-600 text-white">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Phone</h3>
+                            <p class="text-gray-600">+255 755 033 530</p>
+                            <a href="tel:+255755033530" class="text-blue-600 font-semibold hover:underline">Call Now</a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-blue-600 text-white">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Check-in / Check-out</h3>
+                            <p class="text-gray-600">Check-in: 14:00</p>
+                            <p class="text-gray-600">Check-out: 11:00</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="flex-shrink-0">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-blue-600 text-white">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Email</h3>
+                            <p class="text-gray-600">info@atlashotel.com</p>
+                            <a href="mailto:info@atlashotel.com" class="text-blue-600 font-semibold hover:underline">Send Email</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Maps Embed -->
+                <div class="rounded-lg overflow-hidden shadow-lg h-96">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3985.2039065906267!2d36.68315!3d-3.367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18d69e4c0000001%3A0x0!2sArusha%2C%20Tanzania!5e0!3m2!1sen!2stz!4v1234567890" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <!-- About -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Atlas Hotel Arusha</h3>
+                    <p class="text-gray-400">Providing comfort, luxury, and affordable accommodation in Arusha, Tanzania.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#rooms" class="hover:text-white transition">Rooms</a></li>
+                        <li><a href="#booking" class="hover:text-white transition">Booking</a></li>
+                        <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="https://facebook.com" target="_blank" class="bg-blue-600 hover:bg-blue-700 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="bg-pink-600 hover:bg-pink-700 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="bg-blue-400 hover:bg-blue-500 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://wa.me/255755033530" target="_blank" class="bg-green-600 hover:bg-green-700 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-gray-700 mb-8">
+
+            <div class="text-center text-gray-400">
+                <p>&copy; 2024 Atlas Hotel Arusha. All rights reserved.</p>
+                <p class="mt-2">Designed for your comfort and convenience</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/255755033530?text=Hello%2C%20I%20want%20to%20book%20a%20room%20at%20Atlas%20Hotel%20Arusha.%20Please%20assist%20me." target="_blank" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center z-40 transition transform hover:scale-110 floating-whatsapp">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
